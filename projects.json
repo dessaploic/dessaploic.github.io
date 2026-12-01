@@ -1,0 +1,161 @@
+{
+  "site": {
+    "name": "Dessap Loic",
+    "title": "Robotics & STEM Educator",
+    "intro": "I coach youth robotics teams and run hands-on STEM workshops in Cameroon, from first robot kits in the classroom to international competitions. PLACEHOLDER: replace this intro with your own words.",
+    "email": "you@example.com",
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/dessaploic" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/" }
+    ],
+    "webp": false
+  },
+  "projects": [
+    {
+      "slug": "first-global-2026",
+      "title": "FIRST Global Challenge 2026 — Team Cameroon",
+      "summary": "Mentoring Team Cameroon at the international FIRST Global robotics championship.",
+      "description": "PLACEHOLDER: Describe the challenge theme, how the team prepared, what the robot had to do, and how the team performed.\n\nAdd a second paragraph about what the students learned, partnerships, and what comes next.",
+      "role": "Team mentor & coach",
+      "tools": ["FIRST Global robot kit", "Robot design", "Team coaching"],
+      "year": "2026",
+      "date": "October 2026",
+      "tags": ["Robotics", "Competition", "International"],
+      "cover": "img/first-global-2026-team-2.jpg",
+      "media": [
+        { "file": "img/first-global-2026-team-2.jpg", "caption": "Team Cameroon at the FIRST Global 2026 pit area." },
+        { "file": "img/first-global-2026-booth-1.jpg", "caption": "The team at the Cameroon booth." },
+        { "file": "img/first-global-2026-booth-2.jpg", "caption": "Getting the robot ready in the pit." },
+        { "file": "img/first-global-2026-robot.jpg", "caption": "The robot on the competition field." },
+        { "file": "img/first-global-2026-match.jpg", "caption": "A match in progress in the arena." },
+        { "file": "img/first-global-2026-team-1.jpg", "caption": "Team Cameroon in traditional dress." },
+        { "file": "img/first-global-2026-team-3.jpg", "caption": "The team in front of the Cameroon flag." },
+        { "file": "img/first-global-2026-booth-3.jpg", "caption": "The team and robot at the Cameroon booth." },
+        { "file": "img/first-global-2026-alliance.jpg", "caption": "Teams together with their national flags." },
+        { "file": "video/first-global-2026-ceremony.mp4", "caption": "The opening ceremony." },
+        { "file": "video/first-global-2026-arena.mp4", "caption": "Inside the competition arena." }
+      ]
+    },
+    {
+      "slug": "tech-summit-2026",
+      "title": "Cameroon International Tech Summit 2026",
+      "summary": "Showcasing student-built robots on stage at Cameroon's national tech summit.",
+      "description": "PLACEHOLDER: Describe the summit, why the team was invited, and what the students demonstrated.\n\nMention partner schools (e.g. Tassah) and any recognition or media coverage.",
+      "role": "Program lead & presenter",
+      "tools": ["Competition robots", "Live demos", "Public speaking"],
+      "year": "2026",
+      "date": "October 2026",
+      "tags": ["Robotics", "Outreach", "Event"],
+      "cover": "img/tech-summit-stage-3.jpg",
+      "media": [
+        { "file": "img/tech-summit-stage-3.jpg", "caption": "Students presenting their robots on the main stage." },
+        { "file": "img/tech-summit-stage-4.jpg", "caption": "Robot demonstration in front of the audience." },
+        { "file": "img/tech-summit-team-flags.jpg", "caption": "The team with Cameroon flags and the robot." },
+        { "file": "img/tech-summit-students-demo.jpg", "caption": "Students demonstrating a project at the summit." },
+        { "file": "img/tech-summit-robots.jpg", "caption": "Robots in action in the exhibition area." },
+        { "file": "img/tech-summit-stage-1.jpg", "caption": "Setting up in the main hall." },
+        { "file": "img/tech-summit-stage-2.jpg", "caption": "The team on the big screen at the summit." },
+        { "file": "img/robot-customs-pickup.jpg", "caption": "Collecting our competition robot after it was released by customs." },
+        { "file": "video/tech-summit-stage.mp4", "caption": "On stage at the summit." },
+        { "file": "video/tech-summit-team.mp4", "caption": "The team presenting to the audience." },
+        { "file": "video/tech-summit-robots.mp4", "caption": "Robots driving in the exhibition area." }
+      ]
+    },
+    {
+      "slug": "robotics-for-good-cameroon",
+      "title": "Robotics for Good Youth Challenge — Cameroon",
+      "summary": "Organising a national robotics challenge, part of the AI for Good programme.",
+      "description": "PLACEHOLDER: Describe the AI for Good Robotics for Good Youth Challenge, the theme, the schools that took part, and how winners advance to the international final.\n\nAdd results and highlights.",
+      "role": "National organiser",
+      "tools": ["Robot kits", "Competition fields", "Event planning"],
+      "year": "2026",
+      "date": "March – May 2026",
+      "tags": ["Robotics", "Competition", "AI for Good"],
+      "cover": "img/robotics-challenge-2026-2.jpg",
+      "media": [
+        { "file": "img/ai-for-good-robotics-challenge-cameroon.jpg", "caption": "Robotics for Good Youth Challenge — Cameroon, 28 March 2026." },
+        { "file": "img/robotics-challenge-2026-2.jpg", "caption": "A student runs their robot while younger pupils watch." },
+        { "file": "img/robotics-challenge-2026-1.jpg", "caption": "Teams competing on the challenge field." },
+        { "file": "img/robot-competition-field.jpg", "caption": "Robots on the competition field." },
+        { "file": "img/robotics-competition-2024.jpg", "caption": "The previous edition's challenge field (2024)." },
+        { "file": "video/robotics-challenge-2026.mp4", "caption": "A robot completing a challenge run." },
+        { "file": "video/robot-field-run-1.mp4", "caption": "A practice run on the field." },
+        { "file": "video/robot-field-run-2.mp4", "caption": "A robot picking up game pieces." },
+        { "file": "video/robot-field-run-3.mp4", "caption": "Students guiding their robot during a run." },
+        { "file": "video/line-follower-robot-2.mp4", "caption": "A line-following robot on the track." },
+        { "file": "video/robotics-competition-2024.mp4", "caption": "Highlights from the previous edition (2024)." }
+      ]
+    },
+    {
+      "slug": "first-global-2023-2025",
+      "title": "FIRST Global Challenge — Team Cameroon (2023–2025)",
+      "summary": "Earlier international robotics championships with Team Cameroon.",
+      "description": "PLACEHOLDER: Summarise the earlier FIRST Global seasons: where they took place, the challenge themes, and the team's results.",
+      "role": "Team mentor",
+      "tools": ["FIRST Global robot kit", "Team coaching"],
+      "year": "2023–2025",
+      "date": "2023 – 2025",
+      "tags": ["Robotics", "Competition", "International"],
+      "cover": "img/first-global-team-cameroon-1.jpg",
+      "media": [
+        { "file": "img/first-global-team-cameroon-1.jpg", "caption": "Team Cameroon celebrating with the flag." },
+        { "file": "img/first-global-team-cameroon-2.jpg", "caption": "The team with their robot." },
+        { "file": "img/first-global-team-cameroon-3.jpg", "caption": "Medals and smiles after the competition." },
+        { "file": "img/team-cameroon-singapore.jpg", "caption": "Team Cameroon in Singapore." }
+      ]
+    },
+    {
+      "slug": "school-robotics-programme",
+      "title": "School Robotics Programme",
+      "summary": "Hands-on robotics and coding sessions in partner secondary schools.",
+      "description": "PLACEHOLDER: Describe the programme: partner schools (e.g. Tassah), how often sessions run, what students build and code, and the impact so far.\n\nAdd a note about the student project expo.",
+      "role": "Founder & lead instructor",
+      "tools": ["Robot kits", "Block & text coding", "Sensors", "Laptops"],
+      "year": "2025–2026",
+      "date": "March 2025 – present",
+      "tags": ["Education", "Workshops", "Robotics"],
+      "cover": "img/students-robotics-session.jpg",
+      "media": [
+        { "file": "img/students-robotics-session.jpg", "caption": "Students building and coding a robot together." },
+        { "file": "img/students-coding-robot.jpg", "caption": "Programming the robot on a laptop." },
+        { "file": "img/students-assembling-robot.jpg", "caption": "Assembling a robot from a kit." },
+        { "file": "img/students-building-kits.jpg", "caption": "A full class working with robotics kits." },
+        { "file": "img/school-robotics-program-group.jpg", "caption": "Students from the programme." },
+        { "file": "img/tassah-workshop-2025-1.jpg", "caption": "Tassah workshop, March 2025: a student testing a robot." },
+        { "file": "img/tassah-workshop-2025-2.jpg", "caption": "Tassah workshop: students working on a build." },
+        { "file": "img/tassah-workshop-2025-3.jpg", "caption": "Tassah workshop: the class." },
+        { "file": "video/tassah-workshop-2025.mp4", "caption": "Tassah workshop, March 2025." },
+        { "file": "video/students-coding.mp4", "caption": "A student coding a robot." },
+        { "file": "video/line-follower-robot.mp4", "caption": "Testing a line-following robot." },
+        { "file": "video/student-project-expo-1.mp4", "caption": "Student project expo: a student explains their build." },
+        { "file": "video/student-project-expo-2.mp4", "caption": "Student project expo: a robotic arm made from recycled materials." },
+        { "file": "video/student-project-expo-3.mp4", "caption": "Student project expo: a robot demonstration." }
+      ]
+    },
+    {
+      "slug": "robot-building-workshops",
+      "title": "Robot Building & Training Workshops",
+      "summary": "Building robots from kits and training teams for competition.",
+      "description": "PLACEHOLDER: Describe the kits and equipment you sourced (e.g. VEX, DFRobot, Seeed Wio Terminal), the training sessions, and the robots the teams built.",
+      "role": "Trainer & equipment lead",
+      "tools": ["VEX", "DFRobot", "Pololu", "Seeed Wio Terminal"],
+      "year": "2025–2026",
+      "date": "2025 – 2026",
+      "tags": ["Robotics", "Hardware", "Training"],
+      "cover": "img/first-global-robot-cmr.jpg",
+      "media": [
+        { "file": "img/first-global-robot-cmr.jpg", "caption": "Team Cameroon's competition robot." },
+        { "file": "img/workshop-2026-1.jpg", "caption": "Students working on a robot together." },
+        { "file": "img/workshop-2026-2.jpg", "caption": "A coding and building session." },
+        { "file": "img/workshop-2026-3.jpg", "caption": "Team members during training." },
+        { "file": "img/workshop-2026-4.jpg", "caption": "Students gathered around the robot kit." },
+        { "file": "img/workshop-robot-arms.jpg", "caption": "Robotic arms built during the workshop." },
+        { "file": "img/vex-robot-build-1.jpg", "caption": "A VEX robot build." },
+        { "file": "img/vex-robot-build-2.jpg", "caption": "The VEX robot from the side." },
+        { "file": "img/stem-kits-1.jpg", "caption": "New STEM equipment for workshops: a DFRobot mobile platform." },
+        { "file": "img/stem-kits-2.jpg", "caption": "Seeed Wio Terminal kits for the workshops." },
+        { "file": "video/robot-grid-run.mp4", "caption": "Robots running on a practice grid." }
+      ]
+    }
+  ]
+}
