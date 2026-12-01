@@ -10,6 +10,104 @@
     ],
     "webp": false
   },
+  "seeed": {
+    "authorUrl": "https://www.seeedstudio.com/blog/author/dessap-loic/",
+    "intro": "Articles I've written for the Seeed Studio blog as a Seeed Studio Ranger, about IoT, TinyML and maker events in Cameroon and around the world."
+  },
+  "articles": [
+    {
+      "title": "Establishing our IoT LoRa Meshtastic Sensor Network in Cameroon",
+      "url": "https://www.seeedstudio.com/blog/2026/06/04/iot-lora-meshtastics-sensor-network/",
+      "date": "2026-06-04",
+      "location": "Yaoundé & Douala, Cameroon",
+      "event": { "date": "2026-05", "label": "May 2026", "role": "Workshop host & hackathon organiser" },
+      "summary": "I ran hands-on LoRa and Meshtastic sensor-networking workshops in Yaoundé and Douala, followed by a 24-hour hackathon. Teams designed and built complete LoRa-based tracking solutions, and the work became the base of an off-grid mesh sensor network in Cameroon.",
+      "tags": ["IoT", "LoRa", "Meshtastic", "Hackathon"]
+    },
+    {
+      "title": "HEROES Workshop in Advancing Open Science Hardware Ecosystems",
+      "url": "https://www.seeedstudio.com/blog/2026/02/02/heroes-workshop-in-advancing-open-science-hardware-ecosystems/",
+      "date": "2026-02-02",
+      "location": "Geneva, Switzerland",
+      "event": { "date": "2026-01", "label": "January 2026", "role": "Seeed Studio Ranger" },
+      "summary": "I represented Seeed Studio at the HEROES workshop in Geneva, a meeting on open science hardware. We talked about how open, AI-enabled sensing tools can make research equipment more accessible, and I shared what we've learned building low-cost IoT systems in Cameroon.",
+      "tags": ["Open Hardware", "AI", "Sensors", "Open Science"]
+    },
+    {
+      "title": "From Cameroon to the World's Hardware Capital: My Journey as an Innovation Ambassador at Maker Faire Shenzhen 2025",
+      "url": "https://www.seeedstudio.com/blog/2025/12/08/%F0%9F%87%A8%F0%9F%87%B3-from-cameroon-to-the-worlds-hardware-capital-my-journey-as-an-innovation-ambassador-at-maker-faire-shenzhen-2025/",
+      "date": "2025-12-08",
+      "location": "Shenzhen, China",
+      "event": { "date": "2025-11", "label": "November 2025", "role": "Innovation Ambassador" },
+      "summary": "I was selected as one of the 100 Innovation Ambassadors of 2025 by Seeed Studio and Chaihuo Maker Lab, and travelled to Maker Faire Shenzhen to represent Cameroon. I showed a TinyML crop-disease detector running on the XIAO ESP32S3 and met makers from all over the world.",
+      "tags": ["TinyML", "Maker Faire", "Edge AI", "Agriculture"]
+    },
+    {
+      "title": "SeeedStudio Ranger at the AI for Good Robotic Youth Challenge 2025",
+      "url": "https://www.seeedstudio.com/blog/2025/12/07/seeedstudio-ranger-at-the-ai-for-good-robotic-youth-challenge-2025/",
+      "date": "2025-12-07",
+      "location": "Geneva, Switzerland",
+      "event": { "date": "2025-07-08", "label": "8–9 July 2025", "role": "Mentor & Seeed Studio Ranger" },
+      "summary": "At the AI for Good Robotics for Good Youth Challenge in Geneva, I mentored young teams and ran Seeed hardware demonstrations. Over two days I talked with more than 50 visitors about robotics, AI and how students can start building their own projects.",
+      "tags": ["Robotics", "AI for Good", "Mentoring"]
+    },
+    {
+      "title": "Artificial Intelligence and Internet of Things Conference, Cameroon, under the patronage of the IEEE Region 8 Entrepreneurship Committee",
+      "url": "https://www.seeedstudio.com/blog/2025/06/18/artificial-intelligence-and-internet-of-things-conference-cameroon-patronage-by-ieee-region-8-entrepreneurship-committee/",
+      "date": "2025-06-18",
+      "location": "Yaoundé, Cameroon",
+      "event": { "date": "2025-03", "label": "March 2025", "role": "Co-organiser" },
+      "summary": "I co-organised the AI-IoT 2025 conference in Yaoundé with the support of the IEEE Region 8 Entrepreneurship Committee. It brought researchers, students and entrepreneurs together to explore how AI and IoT can solve local challenges.",
+      "tags": ["AI", "IoT", "Conference", "IEEE"]
+    },
+    {
+      "title": "SeeedStudio at Saft IoT Innovation Day 2025",
+      "url": "https://www.seeedstudio.com/blog/2025/06/08/seeedstudio-at-saft-iot-innovation-day-2025/",
+      "date": "2025-06-08",
+      "location": "Paris, France",
+      "event": { "date": "2025-06-04", "label": "4 June 2025", "role": "Seeed Studio Ranger" },
+      "summary": "I represented Seeed Studio at Saft's IoT Innovation Day at STATION F in Paris, together with Seeed's European business team. We showed industrial IoT and sensing solutions and talked with engineers about edge devices and connectivity.",
+      "tags": ["IoT", "Industry", "Event"]
+    },
+    {
+      "title": "Empowering Innovation with TinyML and IoT at the College of Technology, University of Buea, Cameroon",
+      "url": "https://www.seeedstudio.com/blog/2025/05/21/empowering-innovation-with-tinyml-and-iot-in-buea-cameroon-%F0%9F%87%A8%F0%9F%87%B2/",
+      "date": "2025-05-21",
+      "location": "Buea, Cameroon",
+      "event": { "date": "2025-05", "label": "May 2025", "role": "Workshop host" },
+      "summary": "I hosted the first TinyML and IoT workshop at the University of Buea's College of Technology, for more than 80 students. They trained and deployed their own AI vision models on the XIAO ESP32S3 Sense camera using SenseCraft AI and Edge Impulse.",
+      "tags": ["TinyML", "IoT", "Edge AI", "Workshop"]
+    },
+    {
+      "title": "Seeed's Ranger at Maker Faire Shenzhen, China 2024",
+      "url": "https://www.seeedstudio.com/blog/2024/12/09/seeeds-ranger-at-makerfaireshenzhen-china-2024/",
+      "date": "2024-12-09",
+      "location": "Shenzhen, China",
+      "event": { "date": "2024-11", "label": "November 2024", "role": "Seeed Studio Ranger & exhibitor" },
+      "summary": "I exhibited RobotSave at Maker Faire Shenzhen 2024: a farm robot that reads environmental data with Seeed sensors and sends it over LoRaWAN. I also presented RobotSave Education, our hands-on programme that teaches young people robotics.",
+      "tags": ["Robotics", "Maker Faire", "LoRaWAN", "Agriculture"]
+    },
+    {
+      "title": "Seeed's Ranger at Maker Faire Rome, The European Edition 2024",
+      "url": "https://www.seeedstudio.com/blog/2024/12/07/elementor-105783/",
+      "date": "2024-12-07",
+      "location": "Rome, Italy",
+      "event": { "date": "2024-10", "label": "October 2024", "role": "Seeed Studio Ranger & exhibitor" },
+      "summary": "I brought the RobotSave farm robot to Maker Faire Rome, the European edition. I showed visitors how low-cost sensors and LoRaWAN connectivity can help smallholder farmers monitor their fields.",
+      "tags": ["Robotics", "Maker Faire", "IoT", "Agriculture"]
+    },
+    {
+      "title": "Celebrating the First Seeed Studio Ranger IoT LoRaWAN Workshop in Cameroon (Douala and Yaoundé)",
+      "url": "https://www.seeedstudio.com/blog/2024/09/06/elementor-101296/",
+      "date": "2024-09-06",
+      "location": "Douala & Yaoundé, Cameroon",
+      "event": { "date": "2024-08", "label": "Summer 2024", "role": "Workshop host" },
+      "summary": "I ran the first Seeed Studio Ranger IoT and LoRaWAN workshop in Cameroon, over several days in Douala and Yaoundé. Participants learned to connect sensors, set up LoRaWAN gateways and send real data to the cloud.",
+      "tags": ["IoT", "LoRaWAN", "Workshop"],
+      "image": { "file": "img/stem-kits-2.jpg", "caption": "Seeed Wio Terminal kits I bought for my workshops in Cameroon." }
+    }
+  ],
+  "events": [],
   "projects": [
     {
       "slug": "first-global-2026",

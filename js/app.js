@@ -33,8 +33,50 @@
           <div class="card-top"><h3>${esc(p.title)}</h3><span class="year">${esc(p.year)}</span></div>
           <p>${esc(p.summary)}</p>
           <ul class="tags">${(p.tags || []).map(t => `<li class="tag">${esc(t)}</li>`).join('')}</ul>
+          <span class="card-cta" aria-hidden="true">View project details <span class="arrow">→</span></span>
         </div>
       </a>`).join('');
+  }
+
+  /* ---------- Seeed Studio articles ---------- */
+  const fmtDate = iso => new Date(iso + 'T00:00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+  function renderArticles() {
+    const list = (data.articles || []).slice().sort((a, b) => b.date.localeCompare(a.date));
+    if (!list.length) return;
+    $('#seeed').hidden = false;
+    $('#seeed-intro').textContent = data.seeed?.intro || '';
+    const author = $('#seeed-author');
+    if (data.seeed?.authorUrl) author.href = data.seeed.authorUrl; else author.remove();
+    $('#article-grid').innerHTML = list.map(a => `
+      <article class="card article">
+        ${a.image ? `<div class="card-media">${picture(thumbOf(a.image.file), a.image.caption)}</div>` : ''}
+        <div class="card-body">
+          <p class="article-meta"><time datetime="${esc(a.date)}">${esc(fmtDate(a.date))}</time> · ${esc(a.location)}</p>
+          <h3>${esc(a.title)}</h3>
+          <p>${esc(a.summary)}</p>
+          ${a.image ? `<p class="img-caption">Photo: ${esc(a.image.caption)}</p>` : ''}
+          <ul class="tags">${(a.tags || []).map(t => `<li class="tag">${esc(t)}</li>`).join('')}</ul>
+          <a class="card-cta" href="${esc(a.url)}" target="_blank" rel="noopener">Read on Seeed Studio <span class="arrow">→</span></a>
+        </div>
+      </article>`).join('');
+  }
+
+  /* ---------- talks & workshops timeline (from articles + extra "events") ---------- */
+  function renderTimeline() {
+    const items = (data.articles || []).filter(a => a.event).map(a => ({
+      date: a.event.date, label: a.event.label, role: a.event.role, location: a.location, title: a.title, url: a.url
+    })).concat(data.events || []);
+    if (!items.length) return;
+    items.sort((a, b) => String(b.date).localeCompare(String(a.date)));
+    $('#talks').hidden = false;
+    $('#timeline').innerHTML = items.map(e => `
+      <li class="tl-item">
+        <div class="tl-date">${esc(e.label || e.date)}</div>
+        <div class="tl-body">
+          <h3>${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : esc(e.title)}</h3>
+          <p class="tl-meta"><span class="tl-place">${esc(e.location)}</span><span class="tl-role">${esc(e.role)}</span></p>
+        </div>
+      </li>`).join('');
   }
 
   /* ---------- project detail ---------- */
@@ -147,6 +189,6 @@
   /* ---------- boot ---------- */
   fetch('projects.json', { cache: 'no-cache' })
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(json => { data = json; renderSite(); route(); window.addEventListener('hashchange', route); })
+    .then(json => { data = json; renderSite(); renderArticles(); renderTimeline(); route(); window.addEventListener('hashchange', route); })
     .catch(err => { $('#project-grid').innerHTML = `<p>Could not load projects.json (${esc(err.message)}).</p>`; });
 })();
