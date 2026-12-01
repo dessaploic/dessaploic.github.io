@@ -38,6 +38,43 @@
       </a>`).join('');
   }
 
+  /* ---------- generated article covers (used when an article has no "image") ---------- */
+  const THEMES = [
+    { tags: ['TinyML', 'Edge AI'], icon: 'chip', c: ['#6d28d9', '#c026d3'] },
+    { tags: ['Meshtastic', 'LoRa', 'LoRaWAN', 'IoT'], icon: 'antenna', c: ['#0f766e', '#0891b2'] },
+    { tags: ['Robotics'], icon: 'robot', c: ['#c2410c', '#e11d48'] },
+    { tags: ['Open Hardware', 'Open Science'], icon: 'gear', c: ['#1d4ed8', '#0d9488'] },
+    { tags: ['Conference', 'IEEE', 'Industry', 'Event'], icon: 'mic', c: ['#1e3a8a', '#7c3aed'] },
+    { tags: ['AI'], icon: 'chip', c: ['#4338ca', '#0ea5e9'] }
+  ];
+  const ICONS = {
+    antenna: '<path d="M0 -10 L-26 70 M0 -10 L26 70 M-17 42 H17 M-9 16 H9"/><circle cx="0" cy="-16" r="7" fill="#fff"/><path d="M-30 -42 A40 40 0 0 0 -30 10 M30 -42 A40 40 0 0 1 30 10 M-52 -62 A70 70 0 0 0 -52 30 M52 -62 A70 70 0 0 1 52 30"/>',
+    chip: '<rect x="-44" y="-44" width="88" height="88" rx="10"/><rect x="-22" y="-22" width="44" height="44" rx="4" fill="#fff" fill-opacity=".25"/><path d="M-26 -44 V-64 M0 -44 V-64 M26 -44 V-64 M-26 44 V64 M0 44 V64 M26 44 V64 M-44 -26 H-64 M-44 0 H-64 M-44 26 H-64 M44 -26 H64 M44 0 H64 M44 26 H64"/>',
+    robot: '<rect x="-50" y="-34" width="100" height="78" rx="16"/><circle cx="-20" cy="2" r="10" fill="#fff"/><circle cx="20" cy="2" r="10" fill="#fff"/><path d="M-18 28 H18 M0 -34 V-56 M-50 0 H-64 M50 0 H64"/><circle cx="0" cy="-62" r="7" fill="#fff"/>',
+    gear: '<circle r="22"/><path d="M0 -62 V-44 M0 44 V62 M-62 0 H-44 M44 0 H62 M-44 -44 L-31 -31 M31 31 L44 44 M44 -44 L31 -31 M-31 31 L-44 44"/><circle r="44"/>',
+    mic: '<rect x="-20" y="-60" width="40" height="70" rx="20"/><path d="M-38 -6 A38 38 0 0 0 38 -6 M0 32 V58 M-24 58 H24"/>'
+  };
+  function cover(a) {
+    // theme follows the article's first tag that has one, so icon and label agree
+    const firstTag = (a.tags || []).find(tag => THEMES.some(th => th.tags.includes(tag)));
+    const t = THEMES.find(th => th.tags.includes(firstTag)) || THEMES[THEMES.length - 1];
+    const [city, ...rest] = String(a.location || '').split(',');
+    const country = rest.join(',').trim();
+    const sub = [country, a.event?.label].filter(Boolean).join(' · ');
+    const id = 'g' + Math.abs([...a.url].reduce((h, ch) => (h * 31 + ch.charCodeAt(0)) | 0, 7));
+    const topic = firstTag || (a.tags || [])[0] || '';
+    return `<svg class="cover" viewBox="0 0 640 360" role="img" aria-label="${esc(topic + ' — ' + a.location)}" preserveAspectRatio="xMidYMid slice">
+      <defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${t.c[0]}"/><stop offset="1" stop-color="${t.c[1]}"/></linearGradient>
+      <pattern id="${id}p" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".08"/></pattern></defs>
+      <rect width="640" height="360" fill="url(#${id})"/><rect width="640" height="360" fill="url(#${id}p)"/>
+      <circle cx="500" cy="150" r="130" fill="#fff" fill-opacity=".08"/>
+      <g transform="translate(500 150) scale(1.35)" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">${ICONS[t.icon]}</g>
+      <text x="36" y="56" fill="#fff" fill-opacity=".85" font-family="system-ui, Segoe UI, sans-serif" font-size="20" font-weight="700" letter-spacing="2">${esc(topic.toUpperCase())}</text>
+      <text x="36" y="292" fill="#fff" font-family="system-ui, Segoe UI, sans-serif" font-size="44" font-weight="800">${esc(city.trim())}</text>
+      <text x="36" y="328" fill="#fff" fill-opacity=".85" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="500">${esc(sub)}</text>
+    </svg>`;
+  }
+
   /* ---------- Seeed Studio articles ---------- */
   const fmtDate = iso => new Date(iso + 'T00:00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
   function renderArticles() {
@@ -49,7 +86,7 @@
     if (data.seeed?.authorUrl) author.href = data.seeed.authorUrl; else author.remove();
     $('#article-grid').innerHTML = list.map(a => `
       <article class="card article">
-        ${a.image ? `<div class="card-media">${picture(thumbOf(a.image.file), a.image.caption)}</div>` : ''}
+        <div class="card-media">${a.image ? picture(thumbOf(a.image.file), a.image.caption) : cover(a)}</div>
         <div class="card-body">
           <p class="article-meta"><time datetime="${esc(a.date)}">${esc(fmtDate(a.date))}</time> · ${esc(a.location)}</p>
           <h3>${esc(a.title)}</h3>

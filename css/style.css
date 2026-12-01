@@ -97,6 +97,7 @@ a { color: var(--accent); }
 .card.article { border-top: 3px solid var(--accent); }
 .article-meta { font-size: 13px !important; font-weight: 600; color: var(--accent) !important; letter-spacing: .02em; }
 .article .card-media { aspect-ratio: 16 / 9; }
+.article .cover { width: 100%; height: 100%; display: block; }
 .img-caption { font-size: 13px !important; font-style: italic; }
 a.card-cta { text-decoration: none; }
 a.card-cta:hover { filter: brightness(1.08); }
