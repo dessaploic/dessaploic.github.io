@@ -18,6 +18,18 @@
     return `<picture>${source}<img src="${esc(src)}" alt="${esc(alt)}" class="${cls}" ${eager ? '' : 'loading="lazy"'} decoding="async"></picture>`;
   }
 
+  // "View on LinkedIn": the post's own URL, else the profile's activity feed (from the LinkedIn link in site.links)
+  function liUrl(x) {
+    if (!x?.linkedin) return '';
+    if (x.linkedin.url) return x.linkedin.url;
+    const prof = (data.site.links || []).find(l => /linkedin\.com\/in\//.test(l.url));
+    return prof ? prof.url.replace(/\/?$/, '/') + 'recent-activity/all/' : '';
+  }
+  const liBtn = (x, cls = 'card-cta li-cta') => {
+    const u = liUrl(x);
+    return u ? `<a class="${cls}" href="${esc(u)}" target="_blank" rel="noopener">View on LinkedIn <span class="arrow">↗</span></a>` : '';
+  };
+
   /* ---------- home ---------- */
   function renderSite() {
     const s = data.site;
@@ -28,7 +40,7 @@
     $('#contact-links').innerHTML = links.join('');
     $('#project-grid').innerHTML = data.projects.map((p, i) => `
       <a class="card" href="#/project/${encodeURIComponent(p.slug)}">
-        <div class="card-media">${picture(thumbOf(p.cover || p.media.find(m => !isVideo(m.file))?.file || ''), p.title, { eager: i < 3 })}</div>
+        <div class="card-media">${(f => f ? picture(thumbOf(f), p.title, { eager: i < 3 }) : cover(p, 480))(p.cover || p.media.find(m => !isVideo(m.file))?.file)}</div>
         <div class="card-body">
           <div class="card-top"><h3>${esc(p.title)}</h3><span class="year">${esc(p.year)}</span></div>
           <p>${esc(p.summary)}</p>
@@ -54,23 +66,24 @@
     gear: '<circle r="22"/><path d="M0 -62 V-44 M0 44 V62 M-62 0 H-44 M44 0 H62 M-44 -44 L-31 -31 M31 31 L44 44 M44 -44 L31 -31 M-31 31 L-44 44"/><circle r="44"/>',
     mic: '<rect x="-20" y="-60" width="40" height="70" rx="20"/><path d="M-38 -6 A38 38 0 0 0 38 -6 M0 32 V58 M-24 58 H24"/>'
   };
-  function cover(a) {
+  function cover(a, W = 640) {
     // theme follows the article's first tag that has one, so icon and label agree
     const firstTag = (a.tags || []).find(tag => THEMES.some(th => th.tags.includes(tag)));
     const t = THEMES.find(th => th.tags.includes(firstTag)) || THEMES[THEMES.length - 1];
     const [city, ...rest] = String(a.location || '').split(',');
     const country = rest.join(',').trim();
-    const sub = [country, a.event?.label].filter(Boolean).join(' · ');
-    const id = 'g' + Math.abs([...a.url].reduce((h, ch) => (h * 31 + ch.charCodeAt(0)) | 0, 7));
+    const big = a.coverLabel || city.trim();
+    const sub = a.coverSub ?? [country, a.event?.label].filter(Boolean).join(' · ');
+    const id = 'g' + Math.abs([...(a.url || a.slug || a.title || '')].reduce((h, ch) => (h * 31 + ch.charCodeAt(0)) | 0, 7));
     const topic = firstTag || (a.tags || [])[0] || '';
-    return `<svg class="cover" viewBox="0 0 640 360" role="img" aria-label="${esc(topic + ' — ' + a.location)}" preserveAspectRatio="xMidYMid slice">
+    return `<svg class="cover" viewBox="0 0 ${W} 360" role="img" aria-label="${esc(topic + ' — ' + (a.location || big))}" preserveAspectRatio="xMidYMid slice">
       <defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${t.c[0]}"/><stop offset="1" stop-color="${t.c[1]}"/></linearGradient>
       <pattern id="${id}p" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".08"/></pattern></defs>
-      <rect width="640" height="360" fill="url(#${id})"/><rect width="640" height="360" fill="url(#${id}p)"/>
-      <circle cx="500" cy="150" r="130" fill="#fff" fill-opacity=".08"/>
-      <g transform="translate(500 150) scale(1.35)" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">${ICONS[t.icon]}</g>
+      <rect width="${W}" height="360" fill="url(#${id})"/><rect width="${W}" height="360" fill="url(#${id}p)"/>
+      <circle cx="${W - 140}" cy="150" r="130" fill="#fff" fill-opacity=".08"/>
+      <g transform="translate(${W - 140} 150) scale(${W < 640 ? 1.1 : 1.35})" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">${ICONS[t.icon]}</g>
       <text x="36" y="56" fill="#fff" fill-opacity=".85" font-family="system-ui, Segoe UI, sans-serif" font-size="20" font-weight="700" letter-spacing="2">${esc(topic.toUpperCase())}</text>
-      <text x="36" y="292" fill="#fff" font-family="system-ui, Segoe UI, sans-serif" font-size="44" font-weight="800">${esc(city.trim())}</text>
+      <text x="36" y="292" fill="#fff" font-family="system-ui, Segoe UI, sans-serif" font-size="44" font-weight="800">${esc(big)}</text>
       <text x="36" y="328" fill="#fff" fill-opacity=".85" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="500">${esc(sub)}</text>
     </svg>`;
   }
@@ -93,7 +106,10 @@
           <p>${esc(a.summary)}</p>
           ${a.image ? `<p class="img-caption">Photo: ${esc(a.image.caption)}</p>` : ''}
           <ul class="tags">${(a.tags || []).map(t => `<li class="tag">${esc(t)}</li>`).join('')}</ul>
-          <a class="card-cta" href="${esc(a.url)}" target="_blank" rel="noopener">Read on Seeed Studio <span class="arrow">→</span></a>
+          <div class="card-actions">
+            <a class="card-cta" href="${esc(a.url)}" target="_blank" rel="noopener">Read on Seeed Studio <span class="arrow">→</span></a>
+            ${liBtn(a)}
+          </div>
         </div>
       </article>`).join('');
   }
@@ -101,7 +117,7 @@
   /* ---------- talks & workshops timeline (from articles + extra "events") ---------- */
   function renderTimeline() {
     const items = (data.articles || []).filter(a => a.event).map(a => ({
-      date: a.event.date, label: a.event.label, role: a.event.role, location: a.location, title: a.title, url: a.url
+      date: a.event.date, label: a.event.label, role: a.event.role, location: a.location, title: a.title, url: a.url, linkedin: a.linkedin
     })).concat(data.events || []);
     if (!items.length) return;
     items.sort((a, b) => String(b.date).localeCompare(String(a.date)));
@@ -112,6 +128,8 @@
         <div class="tl-body">
           <h3>${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : esc(e.title)}</h3>
           <p class="tl-meta"><span class="tl-place">${esc(e.location)}</span><span class="tl-role">${esc(e.role)}</span></p>
+          ${e.summary ? `<p class="tl-summary">${esc(e.summary)}</p>` : ''}
+          ${liBtn(e, 'tl-link')}
         </div>
       </li>`).join('');
   }
@@ -129,7 +147,7 @@
         <h1>${esc(p.title)}</h1>
         <p class="summary">${esc(p.summary)}</p>
         <div class="detail-layout">
-          <div class="description">${paras}</div>
+          <div class="description">${paras}${liBtn(p, 'card-cta li-cta')}</div>
           <dl class="facts">
             <div><dt>Role</dt><dd>${esc(p.role)}</dd></div>
             <div><dt>Date</dt><dd>${esc(p.date || p.year)}</dd></div>

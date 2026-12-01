@@ -1,12 +1,12 @@
 {
   "site": {
-    "name": "Dessap Loic",
-    "title": "Robotics & STEM Educator",
+    "name": "Dessap Fomekong Loic",
+    "title": "Sensor Networking Engineer & STEM Educator",
     "intro": "I coach youth robotics teams and run hands-on STEM workshops in Cameroon, from first robot kits in the classroom to international competitions. PLACEHOLDER: replace this intro with your own words.",
     "email": "you@example.com",
     "links": [
       { "label": "GitHub", "url": "https://github.com/dessaploic" },
-      { "label": "LinkedIn", "url": "https://www.linkedin.com/" }
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/dessap-loic-b01aa2128/" }
     ],
     "webp": false
   },
@@ -21,26 +21,29 @@
       "date": "2026-06-04",
       "location": "Yaoundé & Douala, Cameroon",
       "event": { "date": "2026-05", "label": "May 2026", "role": "Workshop host & hackathon organiser" },
-      "summary": "I ran hands-on LoRa and Meshtastic sensor-networking workshops in Yaoundé and Douala, followed by a 24-hour hackathon. Teams designed and built complete LoRa-based tracking solutions, and the work became the base of an off-grid mesh sensor network in Cameroon.",
-      "tags": ["IoT", "LoRa", "Meshtastic", "Hackathon"]
+      "summary": "With Rebase Code Camp and IUT Douala, we launched our first off-grid LoRa Meshtastic sensor network for farmers, built from SenseCAP weather stations, a ChirpStack LoRaWAN backbone, Node-RED and solar-powered relay nodes, with no internet needed. Participants also built a full LoRaWAN pipeline to a Node-RED dashboard, then made a working LoRa GPS tracker in a 24-hour hackathon.",
+      "tags": ["IoT", "LoRa", "Meshtastic", "Hackathon"],
+      "linkedin": { "date": "2026-06-08", "url": "" }
     },
     {
       "title": "HEROES Workshop in Advancing Open Science Hardware Ecosystems",
       "url": "https://www.seeedstudio.com/blog/2026/02/02/heroes-workshop-in-advancing-open-science-hardware-ecosystems/",
       "date": "2026-02-02",
       "location": "Geneva, Switzerland",
-      "event": { "date": "2026-01", "label": "January 2026", "role": "Seeed Studio Ranger" },
-      "summary": "I represented Seeed Studio at the HEROES workshop in Geneva, a meeting on open science hardware. We talked about how open, AI-enabled sensing tools can make research equipment more accessible, and I shared what we've learned building low-cost IoT systems in Cameroon.",
-      "tags": ["Open Hardware", "AI", "Sensors", "Open Science"]
+      "event": { "date": "2026-01-19", "label": "19–21 January 2026", "role": "Seeed Studio representative" },
+      "summary": "I represented Seeed Studio at the HEROES open science hardware workshop, held across CERN, the University of Geneva and the ITU at the UN in Geneva. I showed how open hardware and edge-AI sensing help communities go from idea to field-ready tools, and shared our workshop projects in Cameroon. The talks fed into plans for a UN Open Source Week on climate monitoring and wireless sensor networks.",
+      "tags": ["Open Hardware", "AI", "Sensors", "Open Science"],
+      "linkedin": { "date": "2026-01-27", "url": "" }
     },
     {
       "title": "From Cameroon to the World's Hardware Capital: My Journey as an Innovation Ambassador at Maker Faire Shenzhen 2025",
       "url": "https://www.seeedstudio.com/blog/2025/12/08/%F0%9F%87%A8%F0%9F%87%B3-from-cameroon-to-the-worlds-hardware-capital-my-journey-as-an-innovation-ambassador-at-maker-faire-shenzhen-2025/",
       "date": "2025-12-08",
       "location": "Shenzhen, China",
-      "event": { "date": "2025-11", "label": "November 2025", "role": "Innovation Ambassador" },
-      "summary": "I was selected as one of the 100 Innovation Ambassadors of 2025 by Seeed Studio and Chaihuo Maker Lab, and travelled to Maker Faire Shenzhen to represent Cameroon. I showed a TinyML crop-disease detector running on the XIAO ESP32S3 and met makers from all over the world.",
-      "tags": ["TinyML", "Maker Faire", "Edge AI", "Agriculture"]
+      "event": { "date": "2025-11-13", "label": "13–16 November 2025", "role": "Innovation Ambassador" },
+      "summary": "Maker Faire Shenzhen, Seeed Studio and Chaihuo Maker Space invited me as one of their 100 Innovation Ambassadors. I exhibited the RobotSave Farm project (LoRaWAN, LoRa mesh and off-grid nodes collecting field data for farmers) and Dessbot, our soil-monitoring robot that sends data up to 2 km over LoRa mesh. I also presented our STEM programmes in Cameroon and France. That week I visited WhalesBot in Shanghai to talk about growing those programmes.",
+      "tags": ["IoT", "Maker Faire", "Robotics", "Agriculture"],
+      "linkedin": { "date": "2025-12-05", "url": "" }
     },
     {
       "title": "SeeedStudio Ranger at the AI for Good Robotic Youth Challenge 2025",
@@ -107,7 +110,50 @@
       "image": { "file": "img/stem-kits-2.jpg", "caption": "Seeed Wio Terminal kits I bought for my workshops in Cameroon." }
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "title": "CodeCraft LoRa Mesh IoT workshop at Université Paris-Saclay",
+      "date": "2026-09", "label": "September 2026",
+      "location": "Paris-Saclay, France", "role": "Workshop host, with Seeed Studio",
+      "summary": "With Shihan Gao from Seeed Studio, we set up a local LoRa mesh network at the university so people could message each other without Wi-Fi or mobile signal. I showed LoRaMesh Farm, my idea for connecting farm sensors and farmers with LoRaWAN, Meshtastic and solar relay nodes. Participants also made small games on the Wio Terminal and Grove Beginner Kit with AI-assisted coding.",
+      "linkedin": { "date": "2026-10-26", "url": "" }
+    },
+    {
+      "title": "10 Years of TME Education: open tech day",
+      "date": "2026-09-19", "label": "19 September 2026",
+      "location": "Buea, Cameroon", "role": "TME Education Ambassador",
+      "summary": "A free day at Orange Digital Center Buea marking ten years of TME Education. It included an electronics workshop, a robot car race, a 3D-printing hackathon, and student projects in TinyML, IoT and robotics.",
+      "linkedin": { "date": "2026-09-11", "url": "" }
+    },
+    {
+      "title": "Talk: Tabletop games as low-cost STEM teaching tools in Sub-Saharan Africa",
+      "date": "2026-06-23", "label": "23–25 June 2026",
+      "location": "Trieste, Italy", "role": "Speaker, ICTP conference",
+      "summary": "At ICTP's conference on non-digital, game-based learning in physics and STEM, I spoke about our work in Cameroon. Where electricity, internet and lab equipment are scarce, board, card and tile games can teach circuits, motion and logic. I showed how adapting them to local languages and classrooms makes science easier to reach.",
+      "linkedin": { "date": "2026-06-30", "url": "" }
+    },
+    {
+      "title": "Edge AI workshop with the Arduino Uno Q",
+      "date": "2026-05", "label": "May 2026",
+      "location": "Cameroon", "role": "Workshop host, TME Education Ambassador",
+      "summary": "We introduced our community to the Arduino Uno Q and Arduino App Lab, linking it to TME Education sensor boards and the OpenClaw AI agent. The main project, built by Plastibytes, was a face-recognition door lock: a USB camera, a servo and an Edge Impulse model running on the board itself.",
+      "linkedin": { "date": "2026-05-04", "url": "" }
+    },
+    {
+      "title": "Arduino Day 2026 at ENSPY",
+      "date": "2026-03-27", "label": "27 March 2026",
+      "location": "Yaoundé, Cameroon", "role": "Organiser, with TME Education",
+      "summary": "An afternoon for the open-source community at the National Advanced School of Engineering of Yaoundé. It had an exhibition of local AI and IoT projects, hands-on time with the new Arduino Q boards, and workshops, sponsored by TME Education and supported by Seeed Studio, RobotSave-GeBox and Plastibytes.",
+      "linkedin": { "date": "2026-03-23", "url": "" }
+    },
+    {
+      "title": "STEM and robotics outreach for young people, especially girls (featured on VoxAfrica)",
+      "date": "2019-02", "label": "February 2019",
+      "location": "Cameroon", "role": "Workshop host, TME Education & RobotSave",
+      "summary": "A session showing young people, and girls in particular, how robotics and STEM can help solve problems in their own communities. VoxAfrica TV reported on it.",
+      "linkedin": { "date": "2019-02-15", "url": "" }
+    }
+  ],
   "projects": [
     {
       "slug": "first-global-2026",
@@ -163,7 +209,8 @@
       "slug": "robotics-for-good-cameroon",
       "title": "Robotics for Good Youth Challenge — Cameroon",
       "summary": "Organising a national robotics challenge, part of the AI for Good programme.",
-      "description": "PLACEHOLDER: Describe the AI for Good Robotics for Good Youth Challenge, the theme, the schools that took part, and how winners advance to the international final.\n\nAdd results and highlights.",
+      "description": "We ran Cameroon's official national qualifier for the AI for Good Robotics for Good Youth Challenge, the route to the grand final at the AI for Good Global Summit organised by the ITU and the United Nations. Young people aged 10 to 18 designed, built and programmed robots to tackle food security. One junior team and one senior team earned a place at the final in Geneva on 7–8 July 2026, with summit passes and the chance to meet UN officials and global tech partners.\n\nDigital Cameroon, RobotSave-GeBox, TME Education and Cameroon Flying Labs organised the tournament together with Tassah Academy.\n\nPLACEHOLDER: add the results and the winning teams.",
+      "linkedin": { "date": "2026-02-02", "url": "" },
       "role": "National organiser",
       "tools": ["Robot kits", "Competition fields", "Event planning"],
       "year": "2026",
@@ -188,7 +235,8 @@
       "slug": "first-global-2023-2025",
       "title": "FIRST Global Challenge — Team Cameroon (2023–2025)",
       "summary": "Earlier international robotics championships with Team Cameroon.",
-      "description": "PLACEHOLDER: Summarise the earlier FIRST Global seasons: where they took place, the challenge themes, and the team's results.",
+      "description": "FIRST Global Challenge 2025, Panama: Gold medal. Our team from the Tassah Academy STEM Club, picked through TME Education robotics workshops, was part of the winning alliance with Mexico, Venezuela and Panama. That year's theme was restoring environmental balance. The students' robot collected balls representing ocean plastic, passed them to human players for recycling, and did precise lifts with a custom cord mechanism.\n\nTravel problems meant the team missed the first days of the competition. They rebuilt the robot on site, after taking it apart in Cameroon to travel, and even improved it with help from the FGC repair crew and our alliance partners. I mentored the team alongside Country Manager Janet Bih and mentors Asafor Ndifor, Nsoh Ndeh-Fofang, Samba and Mataquai.\n\nPLACEHOLDER: add the 2023 and 2024 seasons (location, theme, results).",
+      "linkedin": { "date": "2025-11-11", "url": "" },
       "role": "Team mentor",
       "tools": ["FIRST Global robot kit", "Team coaching"],
       "year": "2023–2025",
@@ -254,6 +302,37 @@
         { "file": "img/stem-kits-2.jpg", "caption": "Seeed Wio Terminal kits for the workshops." },
         { "file": "video/robot-grid-run.mp4", "caption": "Robots running on a practice grid." }
       ]
+    },
+    {
+      "slug": "meshclaw",
+      "title": "MeshClaw: an offline AI agent on a LoRa mesh",
+      "summary": "An open-source plugin that connects the OpenClaw AI agent to Meshtastic mesh networks.",
+      "description": "MeshClaw is an open-source channel plugin that links Meshtastic radios to the OpenClaw AI agent framework, so a field network with no internet can still use an AI assistant. It runs fully offline with Ollama and can use the Gemini API when there is a connection.\n\nIt already lets you chat with the model over the radio to get live weather data back on an offline phone, and switch physical relays at remote sites with a plain text message such as \"turn on the basecamp lights\". Next, we want to feed live node data (GPS position, environmental sensors and device status) into the agent's context.",
+      "role": "Developer",
+      "tools": ["Meshtastic", "LoRa", "OpenClaw", "Ollama", "Gemini API", "Seeed Studio hardware"],
+      "year": "2026",
+      "date": "April 2026",
+      "tags": ["AI", "Meshtastic", "LoRa", "Open Source"],
+      "coverLabel": "MeshClaw",
+      "coverSub": "Offline AI · LoRa mesh",
+      "media": [],
+      "linkedin": { "date": "2026-04-13", "url": "" }
+    },
+    {
+      "slug": "robotsave-prototype-2019",
+      "title": "RobotSave: environmental monitoring robot prototype",
+      "summary": "The first RobotSave prototype, a robot for collecting environmental data in hard-to-reach places.",
+      "description": "In 2019 we field-tested our first RobotSave prototype, a robot built to gather environmental data and explore places people can't easily reach. It's the early version of the RobotSave farm robot I later exhibited at Maker Faire Rome and Maker Faire Shenzhen.\n\nPLACEHOLDER: add the sensors, how it was built, and what the tests showed.",
+      "role": "Builder",
+      "tools": ["Arduino", "Sensors", "Mobile robot platform"],
+      "year": "2019",
+      "date": "August 2019",
+      "tags": ["Robotics", "Environment", "Arduino"],
+      "cover": "img/robotsave-prototype-2019.jpg",
+      "media": [
+        { "file": "img/robotsave-prototype-2019.jpg", "caption": "Testing the RobotSave prototype outdoors, August 2019 (still from the LinkedIn video)." }
+      ],
+      "linkedin": { "date": "2019-08-18", "url": "" }
     }
   ]
 }
