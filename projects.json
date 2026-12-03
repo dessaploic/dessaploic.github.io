@@ -2,7 +2,7 @@
   "site": {
     "name": "Dessap Fomekong Loic",
     "title": "Sensor Networking Engineer & STEM Educator",
-    "intro": "I coach youth robotics teams and run hands-on STEM workshops in Cameroon, from first robot kits in the classroom to international competitions. ",
+    "intro": "I'm a radio-systems and sensor-networking engineer working between France and Cameroon. I build low-power IoT networks (LoRaWAN, Meshtastic mesh and edge AI) for places the power grid and the internet don't reach. Since 2017 I've also run robotics, electronics and drone workshops for more than 10,000 young people across Cameroon and coached the national team at FIRST Global.",
     "email": "you@example.com",
     "links": [
       { "label": "GitHub", "url": "https://github.com/dessaploic" },
@@ -13,8 +13,7 @@
   "about": {
     "location": "Paris, France · Cameroon",
     "bio": [
-      "I'm a radio-systems and sensor-networking engineer working between France and Cameroon. I design low-power IoT and robotics systems, using LoRaWAN, LoRa mesh (Meshtastic) and edge AI (TinyML), that keep working where the power grid and the internet don't reach. I've worked as a Seeed Studio Ranger and as a TME Education Ambassador.",
-      "I like taking ideas out of the lab and into the field. For Kanda Weather Cameroon, I helped launch a LoRa radiosonde on a hydrogen weather balloon and set up university LoRa gateways to collect its atmospheric data in real time. I've also designed RF links and calibrated sensors for long-range fixed-wing drones and ground robots, including a rover follow mode for collecting microclimate data, and built the telemetry and LoRaWAN monitoring for an electric water shuttle.",
+      "I've worked as a Seeed Studio Ranger and as a TME Education Ambassador. I like taking ideas out of the lab and into the field. For Kanda Weather Cameroon, I helped launch a LoRa radiosonde on a hydrogen weather balloon and set up university LoRa gateways to collect its atmospheric data in real time. I've also designed RF links and calibrated sensors for long-range fixed-wing drones and ground robots, including a rover follow mode for collecting microclimate data, and built the telemetry and LoRaWAN monitoring for an electric water shuttle.",
       "Since 2017 I've run hands-on electronics, robotics and drone workshops across Cameroon, in more than ten regions and for over 10,000 students, and I mentor the national team at the FIRST Global robotics challenge. I'm a licensed drone pilot (EASA A1/A3) and a certified Microdrone instructor."
     ],
     "experience": [
@@ -192,7 +191,75 @@
   ],
   "projects": [
     {
+      "slug": "lora-mesh-farm-network",
+      "category": "iot",
+      "title": "Off-grid LoRa mesh sensor network for farmers",
+      "summary": "A Meshtastic + LoRaWAN network that brings live field data to farmers with no mobile signal.",
+      "description": "With Rebase Code Camp and IUT Douala, we deployed Cameroon's first off-grid LoRa Meshtastic sensor network for agriculture. SenseCAP weather stations measure temperature, humidity, pressure and wind. A ChirpStack LoRaWAN backbone on a Seeed Studio mission pack and a gateway that bridges LoRaWAN and Meshtastic carry the data, and Node-RED handles it. Relay nodes placed by drone, T1000 mesh trackers and solar-powered P1 nodes keep the network running on its own.\n\nFarmers see the data on SenseCAP Indicator touchscreens or receive alerts on a LilyGo LoRa handset that works without a SIM card. No towers and no internet are needed.\n\nThe same programme covered a full LoRaWAN pipeline (SenseCAP sensors → TTN → MQTT → Node-RED dashboard) and ended with a 24-hour hackathon in which students built a working LoRa GPS tracker from scratch.",
+      "role": "Lead engineer & workshop host",
+      "tools": ["Meshtastic", "LoRaWAN", "ChirpStack", "TTN", "Node-RED", "MQTT", "SenseCAP", "Solar P1 nodes", "Drones"],
+      "year": "2026",
+      "date": "May 2026",
+      "tags": ["IoT", "LoRa", "Meshtastic", "Agriculture"],
+      "coverLabel": "LoRa Mesh Farm",
+      "coverSub": "Douala & Yaoundé · 2026",
+      "media": [],
+      "links": [{ "label": "Read on Seeed Studio", "url": "https://www.seeedstudio.com/blog/2026/06/04/iot-lora-meshtastics-sensor-network/" }],
+      "linkedin": { "date": "2026-06-08", "url": "" }
+    },
+    {
+      "slug": "robotsave-farm-dessbot",
+      "category": "iot",
+      "title": "RobotSave Farm & Dessbot",
+      "summary": "A LoRa-connected farm monitoring system and a soil-monitoring robot, shown at Maker Faire Rome and Shenzhen.",
+      "description": "RobotSave Farm collects real-time environmental data for farmers using LoRaWAN, LoRa mesh and off-grid nodes, built with Seeed sensors. Dessbot is our autonomous environmental robot. It checks soil health and farm conditions and sends readings up to 2 km over a LoRa mesh.\n\nI exhibited the project at Maker Faire Rome (October 2024) and Maker Faire Shenzhen (2024 and 2025, as an Innovation Ambassador), together with RobotSave Education, our robotics programme for young people.",
+      "role": "Designer & builder",
+      "tools": ["LoRaWAN", "LoRa mesh", "Seeed sensors", "Robot platform"],
+      "year": "2024–2025",
+      "date": "2024 – 2025",
+      "tags": ["IoT", "Robotics", "Agriculture", "LoRaWAN"],
+      "coverLabel": "RobotSave Farm",
+      "coverSub": "Maker Faire Rome & Shenzhen",
+      "media": [],
+      "links": [
+        { "label": "Maker Faire Shenzhen 2025", "url": "https://www.seeedstudio.com/blog/2025/12/08/%F0%9F%87%A8%F0%9F%87%B3-from-cameroon-to-the-worlds-hardware-capital-my-journey-as-an-innovation-ambassador-at-maker-faire-shenzhen-2025/" },
+        { "label": "Maker Faire Rome 2024", "url": "https://www.seeedstudio.com/blog/2024/12/07/elementor-105783/" }
+      ],
+      "linkedin": { "date": "2025-12-05", "url": "" }
+    },
+    {
+      "slug": "electric-water-shuttle-monitoring",
+      "category": "iot",
+      "title": "Electric water shuttle: telemetry & LoRaWAN monitoring",
+      "summary": "Remote control, a LoRaWAN sensor network and NMEA 2000 decoding for an electric boat.",
+      "description": "At NEAC Industry, I designed and built the monitoring and control system for an electric water shuttle. It has a radio telemetry link to control the thrusters, throttle and motor remotely, and a LoRaWAN sensor network measuring temperature, humidity, wind direction, motion, battery voltage and water ingress.\n\nI also built a CAN bus interface that decodes the boat's NMEA 2000 data and sends it over the IoT network to an NMEA server and an online dashboard, for real-time remote monitoring.",
+      "role": "Embedded systems electronics engineer",
+      "tools": ["LoRaWAN", "CAN bus", "NMEA 2000", "Radio telemetry", "Sensors", "Dashboards"],
+      "year": "2022–2024",
+      "date": "October 2022 – August 2024",
+      "tags": ["IoT", "LoRaWAN", "Embedded", "Marine"],
+      "coverLabel": "Water shuttle",
+      "coverSub": "Caen, France · 2022–2024",
+      "media": []
+    },
+    {
+      "slug": "kanda-weather-radiosonde",
+      "category": "iot",
+      "title": "Kanda Weather Cameroon: LoRa radiosonde",
+      "summary": "Launching a LoRa weather radiosonde on a hydrogen balloon and building the gateway network to receive it.",
+      "description": "For the Kanda Weather Cameroon initiative, we launched a LoRa radiosonde into the upper atmosphere on a hydrogen weather balloon to collect real-time atmospheric data for 12-hour rain forecasts. I installed LoRa gateways in several Cameroonian cities and registered them on The Things Network, to relay data from the radiosonde and from fixed weather stations to the Kanda Weather server.\n\nWe also built a local solar-powered hydrogen production setup to fill the balloons.",
+      "role": "IoT integrator",
+      "tools": ["LoRa", "The Things Network", "Radiosonde", "Weather balloon", "Solar hydrogen production"],
+      "year": "2023",
+      "date": "April – May 2023",
+      "tags": ["IoT", "LoRa", "Weather", "Atmospheric data"],
+      "coverLabel": "Kanda Weather",
+      "coverSub": "Cameroon · 2023",
+      "media": []
+    },
+    {
       "slug": "first-global-2026",
+      "category": "stem",
       "title": "FIRST Global Challenge 2026 — Team Cameroon",
       "summary": "Mentoring Team Cameroon at the international FIRST Global robotics championship.",
       "description": "PLACEHOLDER: Describe the challenge theme, how the team prepared, what the robot had to do, and how the team performed.\n\nAdd a second paragraph about what the students learned, partnerships, and what comes next.",
@@ -218,6 +285,7 @@
     },
     {
       "slug": "tech-summit-2026",
+      "category": "stem",
       "title": "Cameroon International Tech Summit 2026",
       "summary": "Showcasing student-built robots on stage at Cameroon's national tech summit.",
       "description": "PLACEHOLDER: Describe the summit, why the team was invited, and what the students demonstrated.\n\nMention partner schools (e.g. Tassah) and any recognition or media coverage.",
@@ -243,6 +311,7 @@
     },
     {
       "slug": "robotics-for-good-cameroon",
+      "category": "stem",
       "title": "Robotics for Good Youth Challenge — Cameroon",
       "summary": "Organising a national robotics challenge, part of the AI for Good programme.",
       "description": "We ran Cameroon's official national qualifier for the AI for Good Robotics for Good Youth Challenge, the route to the grand final at the AI for Good Global Summit organised by the ITU and the United Nations. Young people aged 10 to 18 designed, built and programmed robots to tackle food security. One junior team and one senior team earned a place at the final in Geneva on 7–8 July 2026, with summit passes and the chance to meet UN officials and global tech partners.\n\nDigital Cameroon, RobotSave-GeBox, TME Education and Cameroon Flying Labs organised the tournament together with Tassah Academy.\n\nPLACEHOLDER: add the results and the winning teams.",
@@ -269,6 +338,7 @@
     },
     {
       "slug": "first-global-2023-2025",
+      "category": "stem",
       "title": "FIRST Global Challenge — Team Cameroon (2023–2025)",
       "summary": "Earlier international robotics championships with Team Cameroon.",
       "description": "FIRST Global Challenge 2025, Panama: Gold medal. Our team from the Tassah Academy STEM Club, picked through TME Education robotics workshops, was part of the winning alliance with Mexico, Venezuela and Panama. That year's theme was restoring environmental balance. The students' robot collected balls representing ocean plastic, passed them to human players for recycling, and did precise lifts with a custom cord mechanism.\n\nTravel problems meant the team missed the first days of the competition. They rebuilt the robot on site, after taking it apart in Cameroon to travel, and even improved it with help from the FGC repair crew and our alliance partners. I mentored the team alongside Country Manager Janet Bih and mentors Asafor Ndifor, Nsoh Ndeh-Fofang, Samba and Mataquai.\n\nPLACEHOLDER: add the 2023 and 2024 seasons (location, theme, results).",
@@ -288,6 +358,7 @@
     },
     {
       "slug": "school-robotics-programme",
+      "category": "stem",
       "title": "School Robotics Programme",
       "summary": "Hands-on robotics and coding sessions in partner secondary schools.",
       "description": "PLACEHOLDER: Describe the programme: partner schools (e.g. Tassah), how often sessions run, what students build and code, and the impact so far.\n\nAdd a note about the student project expo.",
@@ -316,6 +387,7 @@
     },
     {
       "slug": "robot-building-workshops",
+      "category": "stem",
       "title": "Robot Building & Training Workshops",
       "summary": "Building robots from kits and training teams for competition.",
       "description": "PLACEHOLDER: Describe the kits and equipment you sourced (e.g. VEX, DFRobot, Seeed Wio Terminal), the training sessions, and the robots the teams built.",
@@ -341,6 +413,7 @@
     },
     {
       "slug": "meshclaw",
+      "category": "iot",
       "title": "MeshClaw: an offline AI agent on a LoRa mesh",
       "summary": "An open-source plugin that connects the OpenClaw AI agent to Meshtastic mesh networks.",
       "description": "MeshClaw is an open-source channel plugin that links Meshtastic radios to the OpenClaw AI agent framework, so a field network with no internet can still use an AI assistant. It runs fully offline with Ollama and can use the Gemini API when there is a connection.\n\nIt already lets you chat with the model over the radio to get live weather data back on an offline phone, and switch physical relays at remote sites with a plain text message such as \"turn on the basecamp lights\". Next, we want to feed live node data (GPS position, environmental sensors and device status) into the agent's context.",
@@ -356,6 +429,7 @@
     },
     {
       "slug": "robotsave-prototype-2019",
+      "category": "iot",
       "title": "RobotSave: environmental monitoring robot prototype",
       "summary": "The first RobotSave prototype, a robot for collecting environmental data in hard-to-reach places.",
       "description": "In 2019 we field-tested our first RobotSave prototype, a robot built to gather environmental data and explore places people can't easily reach. It's the early version of the RobotSave farm robot I later exhibited at Maker Faire Rome and Maker Faire Shenzhen.\n\nPLACEHOLDER: add the sensors, how it was built, and what the tests showed.",

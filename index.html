@@ -22,7 +22,7 @@
     // apply saved theme before paint
     try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
-  <link rel="stylesheet" href="css/style.css?v=20261203">
+  <link rel="stylesheet" href="css/style.css?v=20261203b">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -30,9 +30,9 @@
     <div class="wrap topbar-inner">
       <a class="brand" href="#/" data-site="name">Dessap Loic</a>
       <nav class="nav">
-        <a href="#/" data-scroll="about">About</a>
         <a href="#/" data-scroll="projects">Projects</a>
         <a href="#/" data-scroll="talks">Talks</a>
+        <a href="#/" data-scroll="about">About</a>
         <a href="#/" data-scroll="contact">Contact</a>
         <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
           <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg>
@@ -44,14 +44,48 @@
   <main id="main">
     <div id="view-home">
       <section class="hero">
-        <div class="wrap">
-          <p class="eyebrow" data-site="title"></p>
-          <h1 data-site="name"></h1>
-          <p class="lead" data-site="intro"></p>
-          <div class="cta">
-            <a class="btn btn-primary" href="#/" data-scroll="projects">View projects</a>
-            <a class="btn btn-ghost" href="#/" data-scroll="contact">Contact</a>
+        <div class="wrap hero-inner">
+          <div class="hero-text">
+            <p class="eyebrow" data-site="title"></p>
+            <h1 data-site="name"></h1>
+            <p class="lead" data-site="intro"></p>
+            <div class="cta">
+              <a class="btn btn-primary" href="#/" data-scroll="projects">View projects</a>
+              <a class="btn btn-ghost" href="#/" data-scroll="about">More about me</a>
+            </div>
           </div>
+          <div class="hero-photo" id="hero-photo"></div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="wrap">
+          <h2 class="section-title">Projects</h2>
+          <div class="project-group" id="group-iot">
+            <div class="group-head"><h3 class="group-title">IoT &amp; sensor networks</h3><p class="group-intro">Low-power radio networks, sensors and edge AI for places the grid and the internet don't reach.</p></div>
+            <div class="grid" id="iot-grid"></div>
+          </div>
+          <div class="project-group" id="group-stem">
+            <div class="group-head"><h3 class="group-title">STEM education &amp; robotics</h3><p class="group-intro">Robotics teams, competitions and hands-on workshops for young people in Cameroon.</p></div>
+            <div class="grid" id="stem-grid"></div>
+          </div>
+        </div>
+      </section>
+      <section id="seeed" class="section" hidden>
+        <div class="wrap">
+          <div class="section-head">
+            <h2 class="section-title">Featured on Seeed Studio</h2>
+            <a class="more-link" id="seeed-author" href="#" target="_blank" rel="noopener">All my articles ↗</a>
+          </div>
+          <p class="section-intro" id="seeed-intro"></p>
+          <div class="grid" id="article-grid"></div>
+        </div>
+      </section>
+
+      <section id="talks" class="section" hidden>
+        <div class="wrap">
+          <h2 class="section-title">Talks &amp; Workshops</h2>
+          <ol class="timeline" id="timeline"></ol>
         </div>
       </section>
 
@@ -71,31 +105,6 @@
           </div>
           <h3 class="about-sub">Experience</h3>
           <ol class="xp" id="about-experience"></ol>
-        </div>
-      </section>
-
-      <section id="projects" class="section">
-        <div class="wrap">
-          <h2 class="section-title">Projects</h2>
-          <div class="grid" id="project-grid"></div>
-        </div>
-      </section>
-
-      <section id="seeed" class="section" hidden>
-        <div class="wrap">
-          <div class="section-head">
-            <h2 class="section-title">Featured on Seeed Studio</h2>
-            <a class="more-link" id="seeed-author" href="#" target="_blank" rel="noopener">All my articles ↗</a>
-          </div>
-          <p class="section-intro" id="seeed-intro"></p>
-          <div class="grid" id="article-grid"></div>
-        </div>
-      </section>
-
-      <section id="talks" class="section" hidden>
-        <div class="wrap">
-          <h2 class="section-title">Talks &amp; Workshops</h2>
-          <ol class="timeline" id="timeline"></ol>
         </div>
       </section>
 
@@ -127,6 +136,6 @@
   </dialog>
 
   <noscript><p class="wrap">This site needs JavaScript to show the projects.</p></noscript>
-  <script src="js/app.js?v=20261203"></script>
+  <script src="js/app.js?v=20261203b"></script>
 </body>
 </html>

@@ -38,7 +38,13 @@
     const links = [`<a class="btn btn-primary" href="mailto:${esc(s.email)}">Email me</a>`]
       .concat((s.links || []).map(l => `<a class="btn btn-ghost" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`));
     $('#contact-links').innerHTML = links.join('');
-    $('#project-grid').innerHTML = data.projects.map((p, i) => `
+    // profile photo (site.photo) or initials until one is added
+    const initials = String(s.name || '').split(/\s+/).filter(Boolean).map(w => w[0]).filter((c, i, a) => i === 0 || i === a.length - 1).join('').toUpperCase();
+    $('#hero-photo').innerHTML = s.photo
+      ? `<img src="${esc(ASSETS + s.photo)}" alt="${esc(s.name)}" width="320" height="320">`
+      : `<div class="avatar" aria-hidden="true">${esc(initials)}</div>`;
+    // projects split by category: IoT first, then STEM
+    const card = (p, i) => `
       <a class="card" href="#/project/${encodeURIComponent(p.slug)}">
         <div class="card-media">${(f => f ? picture(thumbOf(f), p.title, { eager: i < 3 }) : cover(p, 480))(p.cover || p.media.find(m => !isVideo(m.file))?.file)}</div>
         <div class="card-body">
@@ -47,7 +53,14 @@
           <ul class="tags">${(p.tags || []).map(t => `<li class="tag">${esc(t)}</li>`).join('')}</ul>
           <span class="card-cta" aria-hidden="true">View project details <span class="arrow">→</span></span>
         </div>
-      </a>`).join('');
+      </a>`;
+    [['iot', '#iot-grid', '#group-iot'], ['stem', '#stem-grid', '#group-stem']].forEach(([cat, grid, group]) => {
+      // newest first, by the latest year mentioned in "year" (stable for ties)
+      const lastYear = p => Math.max(0, ...(String(p.year).match(/\d{4}/g) || []).map(Number));
+      const list = data.projects.filter(p => (p.category || 'stem') === cat).sort((a, b) => lastYear(b) - lastYear(a));
+      $(grid).innerHTML = list.map(card).join('');
+      $(group).hidden = !list.length;
+    });
   }
 
   /* ---------- about / biography ---------- */
@@ -167,7 +180,9 @@
         <h1>${esc(p.title)}</h1>
         <p class="summary">${esc(p.summary)}</p>
         <div class="detail-layout">
-          <div class="description">${paras}${liBtn(p, 'card-cta li-cta')}</div>
+          <div class="description">${paras}
+            <div class="card-actions">${(p.links || []).map(l => `<a class="card-cta" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} <span class="arrow">→</span></a>`).join('')}${liBtn(p, 'card-cta li-cta')}</div>
+          </div>
           <dl class="facts">
             <div><dt>Role</dt><dd>${esc(p.role)}</dd></div>
             <div><dt>Date</dt><dd>${esc(p.date || p.year)}</dd></div>
