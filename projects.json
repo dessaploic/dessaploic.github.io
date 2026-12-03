@@ -10,6 +10,42 @@
     ],
     "webp": false
   },
+  "about": {
+    "location": "Paris, France · Cameroon",
+    "bio": [
+      "I'm a radio-systems and sensor-networking engineer working between France and Cameroon. I design low-power IoT and robotics systems, using LoRaWAN, LoRa mesh (Meshtastic) and edge AI (TinyML), that keep working where the power grid and the internet don't reach. I've worked as a Seeed Studio Ranger and as a TME Education Ambassador.",
+      "I like taking ideas out of the lab and into the field. For Kanda Weather Cameroon, I helped launch a LoRa radiosonde on a hydrogen weather balloon and set up university LoRa gateways to collect its atmospheric data in real time. I've also designed RF links and calibrated sensors for long-range fixed-wing drones and ground robots, including a rover follow mode for collecting microclimate data, and built the telemetry and LoRaWAN monitoring for an electric water shuttle.",
+      "Since 2017 I've run hands-on electronics, robotics and drone workshops across Cameroon, in more than ten regions and for over 10,000 students, and I mentor the national team at the FIRST Global robotics challenge. I'm a licensed drone pilot (EASA A1/A3) and a certified Microdrone instructor."
+    ],
+    "experience": [
+      { "role": "Seeed Studio Ranger", "org": "Seeed Studio", "dates": "Jun 2024 – Jan 2026", "text": "Ran perception and IoT workshops with Seeed kits (SenseCAP sensors, XIAO ESP32S3, TinyML modules) and represented Seeed at events, demonstrating industrial LoRaWAN sensors and gateways." },
+      { "role": "IoT services & network deployment", "org": "RobotSave-GeBox", "dates": "Sep 2020 – Aug 2025", "place": "Île-de-France, France", "text": "Deployed IoT networks over LoRaWAN, LoRa mesh, LTE, Wi-Fi and GSM." },
+      { "role": "Embedded systems electronics engineer", "org": "NEAC Industry", "dates": "Oct 2022 – Aug 2024", "place": "Caen, France", "text": "Built monitoring and remote control for an electric water shuttle: radio telemetry for thrusters and motor, a LoRaWAN sensor network, and NMEA 2000 CAN bus decoding to a live dashboard." },
+      { "role": "IoT integrator (internship)", "org": "Kanda Weather Group", "dates": "Apr – May 2023", "text": "Registered LoRa gateways on The Things Network in Cameroonian cities and launched a weather radiosonde on a hydrogen balloon to support 12-hour rain forecasts." },
+      { "role": "Apprentice engineer, applied physics & embedded electronics", "org": "FACTEM", "dates": "Sep 2021 – Jul 2022", "place": "Caen, France", "text": "Designed STM32/ESP32 acquisition boards for infrared temperature sensors in pilot helmets, a USB adapter for a pilot helmet, and an analogue audio interface board." },
+      { "role": "Mathematics teacher", "org": "Acadomia", "dates": "May 2021 – Apr 2022", "place": "France", "text": "Taught maths from secondary school to university level." },
+      { "role": "Drone projects & youth STEM coordinator", "org": "Cameroon Flying Labs", "dates": "Jan 2020 – Feb 2021", "place": "Cameroon", "text": "Coordinated drone mapping for a solar installation in the Far North and a youth drone-training programme; flew and maintained the drones." },
+      { "role": "Education Ambassador", "org": "TME Education", "dates": "Jun 2018 – 2020", "place": "Cameroon", "text": "Ran electronics and robotics workshops with kits where training is hard to access, across more than ten regions and over 10,000 students." },
+      { "role": "Technical mentor, Teams Cameroon & Kenya", "org": "FIRST Global", "dates": "May 2018 – Nov 2019", "text": "Guided students in designing, building and programming their competition robots." },
+      { "role": "Cameroon Flying Labs coordinator", "org": "WeRobotics", "dates": "Oct 2017 – May 2018", "place": "Cameroon", "text": "Matched robotics and drone solutions to environmental work in farming, fishing, conservation and climate resilience." },
+      { "role": "Robotics operator", "org": "Will & Brothers Consulting", "dates": "Oct 2017 – Feb 2018", "place": "Cameroon", "text": "Built, flew and maintained UAVs and UGVs, including driver, sensor and power boards and BLE/NRF radio links." }
+    ],
+    "education": [
+      { "degree": "Research Master's, communicating systems for complex environments", "school": "Université Gustave Eiffel", "dates": "2024 – 2026" },
+      { "degree": "Engineering degree (Diplôme d'ingénieur), embedded electronic systems", "school": "ENSICAEN", "dates": "2021 – 2024" },
+      { "degree": "Professional bachelor's, mechatronics for space", "school": "UVSQ – Université de Versailles Saint-Quentin-en-Yvelines", "dates": "2019 – 2020" },
+      { "degree": "Engineering licence, telecommunications – radiocommunication", "school": "National Advanced School of Posts, Telecommunications and ICT (Yaoundé)", "dates": "2015 – 2018" }
+    ],
+    "certifications": [
+      { "name": "UAV remote pilot, open sub-categories A1 & A3", "by": "EASA", "date": "2026" },
+      { "name": "LoRa and LoRaWAN for Internet of Things", "by": "Udemy", "date": "2026" },
+      { "name": "FlowFuse (Node-RED) certificate", "by": "FlowFuse", "date": "2025" },
+      { "name": "LoRaWAN for Advanced Users", "by": "Udemy", "date": "2025" },
+      { "name": "Microdrone certified instructor", "by": "She Maps", "date": "2021" },
+      { "name": "Remote Pilot Licence", "by": "Global Drone Solutions", "date": "2019" }
+    ],
+    "skills": ["LoRaWAN", "LoRa mesh / Meshtastic", "LPWAN", "RF & antenna design", "ChirpStack", "The Things Network", "Node-RED", "MQTT", "Grafana", "TinyML", "ESP32 / STM32", "CAN bus / NMEA 2000", "Sensor instrumentation", "Data-acquisition board design", "Drones (UAV) & UGVs", "Robotics", "Mechatronics", "Project & team coordination", "STEM education"]
+  },
   "seeed": {
     "authorUrl": "https://www.seeedstudio.com/blog/author/dessap-loic/",
     "intro": "Articles I've written for the Seeed Studio blog as a Seeed Studio Ranger, about IoT, TinyML and maker events in Cameroon and around the world."

@@ -50,6 +50,26 @@
       </a>`).join('');
   }
 
+  /* ---------- about / biography ---------- */
+  function renderAbout() {
+    const a = data.about;
+    if (!a) return;
+    $('#about').hidden = false;
+    $('#about-bio').innerHTML = (a.location ? `<p class="about-loc">📍 ${esc(a.location)}</p>` : '') +
+      (a.bio || []).map(t => `<p>${esc(t)}</p>`).join('');
+    $('#about-skills').innerHTML = (a.skills || []).map(s => `<li class="tag">${esc(s)}</li>`).join('');
+    $('#about-education').innerHTML = (a.education || []).map(e =>
+      `<li><strong>${esc(e.degree)}</strong><span>${esc(e.school)} · ${esc(e.dates)}</span></li>`).join('');
+    $('#about-certs').innerHTML = (a.certifications || []).map(c =>
+      `<li><strong>${esc(c.name)}</strong><span>${esc(c.by)} · ${esc(c.date)}</span></li>`).join('');
+    $('#about-experience').innerHTML = (a.experience || []).map(x => `
+      <li class="xp-item">
+        <div class="xp-head"><h4>${esc(x.role)}</h4><span class="xp-dates">${esc(x.dates)}</span></div>
+        <p class="xp-org">${esc(x.org)}${x.place ? ` · ${esc(x.place)}` : ''}</p>
+        ${x.text ? `<p class="xp-text">${esc(x.text)}</p>` : ''}
+      </li>`).join('');
+  }
+
   /* ---------- generated article covers (used when an article has no "image") ---------- */
   const THEMES = [
     { tags: ['TinyML', 'Edge AI'], icon: 'chip', c: ['#6d28d9', '#c026d3'] },
@@ -244,6 +264,6 @@
   /* ---------- boot ---------- */
   fetch('projects.json', { cache: 'no-cache' })
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(json => { data = json; renderSite(); renderArticles(); renderTimeline(); route(); window.addEventListener('hashchange', route); })
+    .then(json => { data = json; renderSite(); renderAbout(); renderArticles(); renderTimeline(); route(); window.addEventListener('hashchange', route); })
     .catch(err => { $('#project-grid').innerHTML = `<p>Could not load projects.json (${esc(err.message)}).</p>`; });
 })();

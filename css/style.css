@@ -100,6 +100,28 @@ a { color: var(--accent); }
 .card-media .cover { width: 100%; height: 100%; display: block; }
 .img-caption { font-size: 13px !important; font-style: italic; }
 a.card-cta { text-decoration: none; }
+/* about */
+.about-layout { display: grid; gap: 28px; }
+.about-bio p { margin: 0 0 14px; font-size: 1.05rem; line-height: 1.7; max-width: 68ch; }
+.about-bio .about-loc { font-size: 14px; color: var(--muted); font-weight: 600; }
+.about-side { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 20px; align-self: start; }
+.about-side h3 { margin: 0 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.about-side h3:not(:first-child) { margin-top: 20px; }
+.about-side .tags { padding-top: 0; }
+.about-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font-size: 14px; }
+.about-list strong { display: block; font-weight: 600; }
+.about-list span { color: var(--muted); }
+.about-sub { margin: 36px 0 12px; font-size: 1.2rem; }
+.xp { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; border-left: 2px solid var(--border); }
+.xp-item { padding: 0 0 18px 20px; position: relative; }
+.xp-item::before { content: ""; position: absolute; left: -6px; top: 7px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+.xp-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 12px; align-items: baseline; }
+.xp-head h4 { margin: 0; font-size: 1rem; }
+.xp-dates { font-size: 13px; color: var(--muted); font-weight: 600; white-space: nowrap; }
+.xp-org { margin: 2px 0 0; color: var(--accent); font-weight: 600; font-size: 14px; }
+.xp-text { margin: 4px 0 0; color: var(--muted); font-size: 15px; max-width: 72ch; }
+@media (min-width: 900px) { .about-layout { grid-template-columns: 1.6fr 1fr; gap: 40px; } }
+
 .card-actions { display: flex; flex-wrap: wrap; gap: 0 10px; margin-top: auto; }
 .card-cta.li-cta { background: transparent; color: var(--accent); box-shadow: inset 0 0 0 1.5px var(--accent); }
 .tl-summary { margin: 6px 0 0; color: var(--muted); font-size: 15px; max-width: 640px; }
