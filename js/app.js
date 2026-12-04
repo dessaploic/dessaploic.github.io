@@ -174,8 +174,20 @@
     const videos = p.media.filter(m => isVideo(m.file));
     gallery = images;
     // blank-line-separated blocks: "## " heading, "### " subheading, all lines "- " = list, else paragraph
+    const inline = new Set();
     const paras = String(p.description || '').split(/\n\s*\n/).map(t => {
       t = t.trim();
+      // "[[img/file.jpg]]" = that photo from media, shown inline with its caption
+      const ph = t.match(/^\[\[(\S+)\]\]$/);
+      if (ph) {
+        const i = images.findIndex(m => m.file === ph[1]);
+        if (i < 0) return '';
+        inline.add(i);
+        const m = images[i];
+        return `<figure class="thumb inline-photo">
+          <button type="button" data-index="${i}" aria-label="Open image: ${esc(m.caption)}">${picture(m.file, m.caption)}</button>
+          <figcaption>${esc(m.caption)}</figcaption></figure>`;
+      }
       if (t.startsWith('### ')) return `<h3>${esc(t.slice(4))}</h3>`;
       if (t.startsWith('## ')) return `<h2>${esc(t.slice(3))}</h2>`;
       const lines = t.split('\n');
@@ -198,8 +210,8 @@
             <div><dt>Tags</dt><dd><ul class="tags">${(p.tags || []).map(t => `<li class="tag">${esc(t)}</li>`).join('')}</ul></dd></div>
           </dl>
         </div>
-        ${images.length ? `<h2 class="gallery-title">Photos</h2>
-        <div class="gallery">${images.map((m, i) => `
+        ${images.length > inline.size ? `<h2 class="gallery-title">${inline.size ? 'More photos' : 'Photos'}</h2>
+        <div class="gallery">${images.map((m, i) => inline.has(i) ? '' : `
           <figure class="thumb">
             <button type="button" data-index="${i}" aria-label="Open image: ${esc(m.caption)}">${picture(thumbOf(m.file), m.caption)}</button>
             <figcaption>${esc(m.caption)}</figcaption>
