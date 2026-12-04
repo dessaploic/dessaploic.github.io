@@ -173,7 +173,15 @@
     const images = p.media.filter(m => !isVideo(m.file));
     const videos = p.media.filter(m => isVideo(m.file));
     gallery = images;
-    const paras = String(p.description || '').split(/\n\s*\n/).map(t => `<p>${esc(t)}</p>`).join('');
+    // blank-line-separated blocks: "## " heading, "### " subheading, all lines "- " = list, else paragraph
+    const paras = String(p.description || '').split(/\n\s*\n/).map(t => {
+      t = t.trim();
+      if (t.startsWith('### ')) return `<h3>${esc(t.slice(4))}</h3>`;
+      if (t.startsWith('## ')) return `<h2>${esc(t.slice(3))}</h2>`;
+      const lines = t.split('\n');
+      if (lines.every(l => /^- /.test(l))) return `<ul>${lines.map(l => `<li>${esc(l.slice(2))}</li>`).join('')}</ul>`;
+      return `<p>${esc(t)}</p>`;
+    }).join('');
     $('#view-project').innerHTML = `
       <article class="detail"><div class="wrap">
         <a class="back" href="#/" data-scroll="projects">← All projects</a>
