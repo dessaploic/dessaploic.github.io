@@ -3,3 +3,6 @@ whatsapp/
 
 # LinkedIn data export: private, never commit
 linkedin/
+
+# Original source images (resized copies live in assets/img)
+neac_industry/

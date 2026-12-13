@@ -260,7 +260,7 @@
       "category": "iot",
       "title": "Electric water shuttle: telemetry & LoRaWAN monitoring",
       "summary": "Remote control, a LoRaWAN sensor network and NMEA 2000 decoding for an electric boat.",
-      "description": "At NEAC Industry, I designed and built the monitoring and control system for an electric water shuttle. It has a radio telemetry link to control the thrusters, throttle and motor remotely, and a LoRaWAN sensor network measuring temperature, humidity, wind direction, motion, battery voltage and water ingress.\n\nI also built a CAN bus interface that decodes the boat's NMEA 2000 data and sends it over the IoT network to an NMEA server and an online dashboard, for real-time remote monitoring.",
+      "description": "At NEAC Industry, I designed and built the monitoring and control system for an electric water shuttle. It has a radio telemetry link to control the thrusters, throttle and motor remotely, and a LoRaWAN sensor network measuring temperature, humidity, wind direction, motion, battery voltage and water ingress.\n\nI also built a CAN bus interface that decodes the boat's NMEA 2000 data and sends it over the IoT network to an NMEA server and an online dashboard, for real-time remote monitoring.\n\n## Mission 1: a LoRaWAN gateway for NEAC Industry in Caen\n\nTo give the shuttle long-range coverage, I set up a LoRaWAN gateway on a rooftop in Caen, 43.5 m above the ground, with a 12 dBi EU868 MHz antenna. A LoRa node with the same type of antenna transmitted from a car and from the NEAC vessel in the harbour. A mobile telemetry app logged each packet in the field, and the readings were plotted on a 3D map of the route. The link reached 13 km in line of sight.\n\n[[img/neac-caen-lorawan-gateway.jpg]]",
       "role": "Embedded systems electronics engineer",
       "tools": ["LoRaWAN", "CAN bus", "NMEA 2000", "Radio telemetry", "Sensors", "Dashboards"],
       "year": "2022–2024",
@@ -268,7 +268,10 @@
       "tags": ["IoT", "LoRaWAN", "Embedded", "Marine"],
       "coverLabel": "Water shuttle",
       "coverSub": "Caen, France · 2022–2024",
-      "media": []
+      "cover": "img/neac-caen-lorawan-gateway.jpg",
+      "media": [
+        { "file": "img/neac-caen-lorawan-gateway.jpg", "caption": "LoRaWAN gateway on a 43.5 m rooftop in Caen, a 13 km line-of-sight link, and field tests from a car and the NEAC vessel." }
+      ]
     },
     {
       "slug": "kanda-weather-radiosonde",
