@@ -278,7 +278,7 @@
       "category": "iot",
       "title": "Kanda Weather Cameroon: LoRa radiosonde",
       "summary": "Launching a LoRa weather radiosonde on a hydrogen balloon and building the gateway network to receive it.",
-      "description": "For the Kanda Weather Cameroon initiative, we launched a LoRa radiosonde into the upper atmosphere on a hydrogen weather balloon to collect real-time atmospheric data for 12-hour rain forecasts. I installed LoRa gateways in several Cameroonian cities and registered them on The Things Network, to relay data from the radiosonde and from fixed weather stations to the Kanda Weather server.\n\nWe also built a local solar-powered hydrogen production setup to fill the balloons.",
+      "description": "For the Kanda Weather Cameroon initiative, we launched a LoRa radiosonde into the upper atmosphere on a hydrogen weather balloon to collect real-time atmospheric data for 12-hour rain forecasts. I installed LoRa gateways in several Cameroonian cities and registered them on The Things Network, to relay data from the radiosonde and from fixed weather stations to the Kanda Weather server.\n\nWe also built a local solar-powered hydrogen production setup to fill the balloons.\n\n[[img/kanda-weather-balloon-launch.jpg]]\n\n## Mission 2: a community-owned weather network\n\nThe goal of Mission 2 was to help local communities collect their own weather data. We did it by building a balloon and weather station network that the community owns, to predict rain 12 hours ahead.\n\n## Setting up LoRaWAN with gateways\n\n- Choose LoRa devices for the frequency used in your region: US915 MHz in the US, EU868 MHz in Europe and Africa.\n- Register the devices and gateways on The Things Network (TTN).\n- Measure the SNR to find the maximum distance at which the gateways still receive the signal.\n\n[[img/kanda-weather-lorawan-setup.jpg]]\n\nWe installed SenseCAP LoRa gateways with 12 dBi EU868 MHz antennas at ENSET, University of Douala, and at the College of Technology, University of Buea. Both gateways appear on TTN Mapper.\n\n[[img/kanda-weather-gateways-douala-buea.jpg]]",
       "role": "IoT integrator",
       "tools": ["LoRa", "The Things Network", "Radiosonde", "Weather balloon", "Solar hydrogen production"],
       "year": "2023",
@@ -286,7 +286,12 @@
       "tags": ["IoT", "LoRa", "Weather", "Atmospheric data"],
       "coverLabel": "Kanda Weather",
       "coverSub": "Cameroon · 2023",
-      "media": []
+      "cover": "img/kanda-weather-balloon-launch.jpg",
+      "media": [
+        { "file": "img/kanda-weather-balloon-launch.jpg", "caption": "Mission 2: launching weather balloons with the local community to build a network for 12-hour rain forecasts." },
+        { "file": "img/kanda-weather-lorawan-setup.jpg", "caption": "Setting up LoRaWAN: devices, gateways and The Things Network." },
+        { "file": "img/kanda-weather-gateways-douala-buea.jpg", "caption": "SenseCAP LoRa gateways at ENSET, University of Douala, and the College of Technology, University of Buea, on TTN Mapper." }
+      ]
     },
     {
       "slug": "first-global-2026",
