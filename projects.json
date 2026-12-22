@@ -3,7 +3,7 @@
     "name": "Dessap Fomekong Loic",
     "title": "Sensor Networking Engineer & STEM Educator",
     "intro": "I'm a radio-systems and sensor-networking engineer working between France and Cameroon. I build low-power IoT networks (LoRaWAN, Meshtastic mesh and edge AI) for places the power grid and the internet don't reach. Since 2017 I've also run robotics, electronics and drone workshops for more than 10,000 young people across Cameroon and coached the national team at FIRST Global.",
-    "email": "you@example.com",
+    "email": "dessapjoffree@gmail.com",
     "links": [
       { "label": "GitHub", "url": "https://github.com/dessaploic" },
       { "label": "LinkedIn", "url": "https://www.linkedin.com/in/dessap-loic-b01aa2128/" }
@@ -217,6 +217,34 @@
         { "file": "img/paris-saclay-group-2.jpg", "caption": "Group photo at the Université Paris-Saclay FabLab." }
       ],
       "linkedin": { "date": "2026-10-26", "url": "" }
+    },
+    {
+      "slug": "drone-building-flight-testing",
+      "category": "iot",
+      "title": "Drones: building, repairing and flight testing",
+      "summary": "Multirotors and fixed-wing drones I have built, repaired and flown, plus a 720p WiFi video link.",
+      "description": "I build, repair and fly drones for mapping and environmental work, using ArduPilot, PX4 and Cube Orange flight controllers.\n\n## Aircraft\n\n- DJI F550: a hexacopter I assembled myself and flew\n- DJI Inspire 1 and DJI Mavic Pro: quadcopters, flown as pilot\n- Parrot Disco: a fixed-wing drone, flown as pilot\n\n## Building and repair\n\nI have soldered and wired motor drivers, sensor boards and power distribution boards, calibrated ESCs and traced faulty power circuits. I set up and check flight controllers with Mission Planner and QGroundControl.\n\n## 720p WiFi video link\n\nIn a personal project with RobotSave, I built a 720p FPV video link over WiFi. I did the link budget, chose the antennas, wired the transmitter and receiver, set up the video stream and tested it in the field.\n\n## Field work\n\nWith Cameroon Flying Labs, I coordinated drone mapping for a solar installation in the Far North, maintained the drones and helped run a youth drone-training programme. I plan mapping missions with DroneDeploy and Pix4D.",
+      "role": "Builder, pilot & maintainer",
+      "tools": [
+        "ArduPilot",
+        "PX4",
+        "Cube Orange",
+        "Mission Planner",
+        "QGroundControl",
+        "DroneDeploy",
+        "Pix4D"
+      ],
+      "year": "2017–2026",
+      "date": "2017 – 2026",
+      "tags": [
+        "Drones",
+        "Robotics",
+        "ArduPilot",
+        "FPV"
+      ],
+      "coverLabel": "Drones",
+      "coverSub": "Build · Repair · Fly",
+      "media": []
     },
     {
       "slug": "lora-mesh-farm-network",
