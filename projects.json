@@ -37,6 +37,7 @@
       { "degree": "Engineering licence, telecommunications – radiocommunication", "school": "National Advanced School of Posts, Telecommunications and ICT (Yaoundé)", "dates": "2015 – 2018" }
     ],
     "certifications": [
+      { "name": "Car electronics, LIN bus and CAN bus training", "by": "Lucas-Nülle Academy", "date": "2020" },
       { "name": "UAV remote pilot, open sub-categories A1 & A3", "by": "EASA", "date": "2026" },
       { "name": "LoRa and LoRaWAN for Internet of Things", "by": "Udemy", "date": "2026" },
       { "name": "FlowFuse (Node-RED) certificate", "by": "FlowFuse", "date": "2025" },
@@ -282,6 +283,53 @@
         { "label": "Maker Faire Rome 2024", "url": "https://www.seeedstudio.com/blog/2024/12/07/elementor-105783/" }
       ],
       "linkedin": { "date": "2025-12-05", "url": "" }
+    },
+    {
+      "slug": "prototype-car-electronics",
+      "category": "iot",
+      "title": "Prototype car: electronics & digital dashboard",
+      "summary": "Electronics and an interactive dashboard for a prototype car built in Cameroon, plus car electronics training in Germany.",
+      "description": "In 2020 I worked with the Digital Transformation Alliance (DTA) in a team that built a prototype car in Cameroon. The team started from a bare steel frame in a local workshop. I worked mainly on the electronics, including an interactive digital dashboard.\n\n## Digital dashboard\n\nThe dashboard is a screen built into the front panel. It shows speed, time and temperature.\n\n[[img/dta-prototype-car-dashboard.jpg]]\n\n## Lighting and first drive\n\nThe lights were tested on the frame before the body was fitted, and the chassis was driven in the workshop yard in October 2020. The car was then shown at the opening of an innovation centre in Yaoundé.\n\n[[img/dta-prototype-car-lighting-test.jpg]]\n\n[[img/dta-prototype-car-test-drive.jpg]]\n\n## Car electronics training at Lucas-Nülle, Germany\n\nIn September 2020 I completed training at the Lucas-Nülle Academy in Kerpen, Germany. It covered:\n\n- Basics of car electronics\n- Car lighting systems\n- LIN bus\n- CAN bus\n- Photovoltaic systems, including systems connected to the grid\n\n[[img/lucas-nulle-lin-bus-bench.jpg]]\n\n[[img/lucas-nulle-training-car.jpg]]",
+      "role": "Vehicle electronics, in a team",
+      "tools": [
+        "CAN bus",
+        "LIN bus",
+        "Digital dashboard",
+        "Vehicle lighting",
+        "Wiring"
+      ],
+      "year": "2020",
+      "date": "September – October 2020",
+      "tags": [
+        "Automotive",
+        "Embedded",
+        "Electronics"
+      ],
+      "coverLabel": "Prototype car",
+      "coverSub": "Cameroon & Germany · 2020",
+      "cover": "img/dta-prototype-car-test-drive.jpg",
+      "media": [
+        {
+          "file": "img/dta-prototype-car-dashboard.jpg",
+          "caption": "The digital dashboard running, with its wiring underneath."
+        },
+        {
+          "file": "img/dta-prototype-car-lighting-test.jpg",
+          "caption": "Testing the LED lights on the frame."
+        },
+        {
+          "file": "img/dta-prototype-car-test-drive.jpg",
+          "caption": "Driving the chassis in the workshop yard, October 2020."
+        },
+        {
+          "file": "img/lucas-nulle-lin-bus-bench.jpg",
+          "caption": "Training bench with an electric wing mirror and its control boards at Lucas-Nülle."
+        },
+        {
+          "file": "img/lucas-nulle-training-car.jpg",
+          "caption": "Training car with its electronics exposed for measurements at Lucas-Nülle."
+        }
+      ]
     },
     {
       "slug": "electric-water-shuttle-monitoring",
